@@ -1,6 +1,7 @@
 fastapi
-unicorn
+uvicorn
 sqlalchemy
 pydantic
 python-dotenv
 google-generativeai
+pytest
